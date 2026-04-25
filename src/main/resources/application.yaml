@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: javers-demo
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  datasource:
+    url: jdbc:mysql://${MYSQL_HOST:localhost}:56918/employee
+    username: root
+    password: verysecret
+#logging:
+#  level:
+#    root: debug
